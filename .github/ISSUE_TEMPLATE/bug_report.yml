@@ -1,0 +1,27 @@
+name: Bug report
+description: Something does not work as RFC 9383 says it should.
+labels: [bug, needs-triage]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The swift-spake2plus version, and the Swift version and platform.
+      placeholder: 0.1.0, Swift 6.4, macOS 26
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: The smallest code that shows the problem.
+      render: swift
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual result
+      description: What you expected, what you got, and the source for the expectation (specification section, docs).
+    validations:
+      required: true
