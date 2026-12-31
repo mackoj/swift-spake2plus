@@ -59,7 +59,8 @@ jobs:
   macos:
     name: macOS (Xcode 27)
     needs: changes
-    if: needs.changes.outputs.swift == 'true'
+    # Started by hand only (Actions, CI, Run workflow): macOS runners are slow and expensive. Test on a Mac before pushing.
+    if: github.event_name == 'workflow_dispatch' && needs.changes.outputs.swift == 'true'
     runs-on: xcode-27
     timeout-minutes: 30
     steps:

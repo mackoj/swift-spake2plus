@@ -19,6 +19,7 @@ Read `CONSTRAINTS.md` before writing code. Do not weaken it to make a change pas
 
 ## Build and test
 - `swift build` and `swift test`; one test with `swift test --filter <Suite>/<test>`. Pipe through `xcsift` for compact errors.
+- CI tests Linux on each push and pull request. Its macOS job is started by hand: run `swift test` on a Mac before pushing.
 - Format before handing back Swift changes, with the Swift 6.3 toolchain's swift-format, whose line wrapping the format check expects: `swiftly run swift-format format --in-place --parallel --recursive Sources Tests Package.swift +6.3`.
 
 ## Agent skills
